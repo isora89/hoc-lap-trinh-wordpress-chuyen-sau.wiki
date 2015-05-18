@@ -7,3 +7,4 @@ Dàn bài của giáo trình tài liệu học lập trình plugin WordPress t�
 1. [Giới thiệu về WordPress plugin -P1](http://laptrinhweb.org/gioi-thieu-ve-plugin-p1/)
 1. [Giới thiệu về WordPress plugin -P2](http://laptrinhweb.org/gioi-thieu-ve-wordpress-plugin-p2/)
 1. [Xây dựng WordPress plugin căn bản](http://laptrinhweb.org/xay-dung-wordpress-plugin-can-ban/)
+1. [Xây dựng WordPress plugin nâng cao](http://laptrinhweb.org/xay-dung-wordpress-plugin-nang-cao/)
