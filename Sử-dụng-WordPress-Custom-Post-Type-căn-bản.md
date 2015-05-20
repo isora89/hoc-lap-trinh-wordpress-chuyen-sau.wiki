@@ -1,0 +1,5 @@
+Sau khi cài đặt WordPress thì mặc định hệ thống sẽ cung cấp cho bạn 2 kiểu định dạng bài viết là Post & Page, tuy nhiên nếu nhu cầu của bạn muốn sử dụng nhiều kiểu Posts, ví dụ như muốn đưa lên website một sản phẩm nào đó thì bắt buộc bạn phải tạo một kiểu định dạng mới (Post Type) tương ứng với những gì mà bạn đang mong muốn , và cái kiểu định dạng mới này hay còn được gọi là Custom Post Type.  Với kiểu định dạng mới thì bạn hoàn toàn sử dụng lại được những tính năng như là category, tags, featured images. Đây là một phần khá là quan trọng đối với một Developer WordPress, trong bài này tôi sẽ hướng dẫn bạn Sử dụng WordPress Custom Post Type căn bản.
+
+Việc tạo ra các kiểu Custom Post type rất là đơn giản vì có một số công cụ giúp bạn không cần viết code vẫn tạo ra được các kiểu Post mới một cách nhanh chóng. Tuy nhiên trong bài tôi sẽ không hướng dẫn bạn theo cách đó, vì đúng với tiêu chí mà Series đề ra là bạn sẽ từng bước lập trình và gõ từng dòng code để tạo ra những thứ liên quan tới hệ thống WordPress.
+
+Còn tiếp...nhấn vào đây để xem tiếp bài [Sử dụng WordPress Custom Post Type căn bản](http://laptrinhweb.org/su-dung-wordpress-custom-post-type-can-ban/)
