@@ -1,0 +1,3 @@
+Trong bài Hướng dẫn xây dựng WordPress Widget Video tôi sẽ kế thừa lại phần xử lý code của Widget Support, tức là tôi sẽ copy code và thay đổi một số thông tin mà thôi, do đó bài viết sẽ khá ngắn nhưng mục đích chính của tôi là minh họa cho bạn khi plugin có 2 Widget sẽ có cách xử lý tối ưu ra sao.
+
+Còn tiếp...nhấn vào đây để xem tiếp bài [Hướng dẫn xây dựng WordPress Widget Video](http://laptrinhweb.org/huong-dan-xay-dung-wordpress-widget-video/)
