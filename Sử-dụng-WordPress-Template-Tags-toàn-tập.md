@@ -1,0 +1,7 @@
+Template Tags là tập hợp các hàm trong WordPress đã được xây dựng sẵn để người dùng sử dụng trong việc thiết kế template hay còn được gọi với cái tên thân mật là Themes. Nó là một thành phần khá quan trọng và là nền tảng kiến thức bắt buộc bạn phải biết , nếu muốn trờ thành một Developer WordPress chuyên nghiệp. Ở bài Sử dụng WordPress The Loop thì tôi cũng đã giới thiệu đến bạn một số các phương thức hỗ trợ trong Template Tags. Phần này có rất là nhiều phương thức nên tôi chỉ hướng dẫn bạn một số phương thức thông dụng chứ không thể nào trình bày toàn bộ hết các phương thức ở trong document được, bạn có thể tự lên đó để tìm hiểu thêm. Nội dung trong bài Sử dụng WordPress Template Tags toàn tập thì sẽ bao gồm giới thiệu tính năng của một số phương thức, và các phương thức đó được sử dụng tốt ở các file nào trên hệ thống WordPress.
+
+Đầu tiên bạn cần phải đọc document của nó trước để xem một danh sách dài các phương thức, lúc đầu tôi mới nhìn vào cũng muốn chóng mặt luôn.
+
+Bạn truy cập vào đường dẫn https://codex.wordpress.org/Template_Tags, như tôi đã nói ở các bài trước thì phần cấu trúc themes của WordPress có một quy tắc riêng và chúng ta khi thiết kế hoặc đụng chạm tới phần themes thì phải tuân thủ theo quy tắc đó.
+
+Còn tiếp...nhấn vào đây để xem tiếp bài [Sử dụng WordPress Template Tags toàn tập](http://laptrinhweb.org/su-dung-wordpress-template-tags-toan-tap/)
