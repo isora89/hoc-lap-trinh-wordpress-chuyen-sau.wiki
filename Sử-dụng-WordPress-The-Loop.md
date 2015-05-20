@@ -1,0 +1,9 @@
+Ở các bài trước thì tôi hay nhắc đến khái niệm là The Loop, thì trong bài hôm nay thì tôi & bạn sẽ cùng tìm hiểu chi tiết hơn về khái niệm này. Để hiểu rõ cốt lõi nội dung bài viết này thì bạn cần phải biết sử dụng Đối tượng WP_Query(), nếu quên hoặc chưa rành thì nên xem lại bài mà tôi vừa đề cập. Hôm nay tôi sẽ không hướng dẫn bạn viết plugin nửa mà chúng ta sẽ thao tác The Loop trong một themes của WordPress ,cụ thể tôi sẽ dùng themes Twenty ten để demo trực quan hơn so với các themes mặc định khác. Sau khi kết thúc bài Sử dụng WordPress The Loop thì bạn sẽ hiểu rõ hơn sức mạnh của về nó.
+
+The Loop dịch sang tiếng việt có nghĩa là vòng lặp và nó là một hành động được lặp đi lặp lại nhiều lần cho đến khi lặp ra hết dữ liệu thì mới ngưng, The Loop có chức năng tương đương với các hàm vòng lặp trong PHP như là while(), for…vv, Loop trong WordPress thường được đặt trong hàm while() của PHP, nó kết hợp với đối tượng WP_Query() để gọi và lấy ra các dữ liệu bài viết và đổ toàn bộ dữ liệu đó vào themes.
+
+Và những đoạn code nằm trong The Loop, thì  nước ngoài hay gọi là Template Tags, các phương thức bên trong sẽ có từng nhiệm vụ khác nhau như là hiển thị tiêu đề, đường dẫn, nội dung bài viết. Ở bài này thì tôi chỉ giới thiệu bạn một số phương thức thông dụng mà thôi, và tôi sẽ hướng dẫn kỹ hơn phần Template Tags khi chúng ta tìm hiểu vả sử dụng chuyên sâu đến nó.
+
+Vậy câu hỏi đặt ra , The Loop được sử dụng khi nào và thường được xử lý trong các file nào. Do tôi cũng vừa mới tìm hiểu vấn đề này nên tôi cũng không hiểu được là nó hay được gọi sử dụng ở các file nào, nếu tôi có trình bày gì sai thì mong bạn thông cảm và góp ý để tôi hoàn thiện bài viết này hơn.
+
+Còn tiếp...nhấn vào đây để xem tiếp bài [Sử dụng WordPress The Loop](http://laptrinhweb.org/su-dung-wordpress-the-loop/)
