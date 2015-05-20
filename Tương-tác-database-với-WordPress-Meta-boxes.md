@@ -1,0 +1,3 @@
+Như vậy ở bài trước thì tôi đã hướng dẫn đầy đủ cách để bạn tạo mới một box nhưng mọi thứ chỉ dừng lại ở việc hiển thị một dòng text chứ không động chạm và tương tác gì tới database cả. Nhưng bạn đừng quá lo vì ngay sau đây tôi sẽ hướng dẫn bạn tạo ra các thành phần form và tiến hành đưa các giá trị được nhập từ textbox vào database, cũng như giới thiệu đến bạn các phương thức hỗ trợ Tương tác database với WordPress Metaboxes.
+
+Còn tiếp...nhấn vào đây để xem tiếp bài [Tương tác database với WordPress Meta boxes](http://laptrinhweb.org/tuong-tac-database-voi-wordpress-meta-boxes/)
