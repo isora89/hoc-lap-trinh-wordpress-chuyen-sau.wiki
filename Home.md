@@ -1,4 +1,4 @@
-Dàn bài của giáo trình tài liệu học lập trình plugin WordPress từ căn bản đến nâng caosẽ bao gồm những bài viết sau:
+Dàn bài của giáo trình tài liệu học lập trình plugin WordPress từ căn bản đến nâng cao sẽ bao gồm những bài viết sau:
 
 1. [Giới thiệu về WordPress](http://laptrinhweb.org/gioi-thieu-ve-wordpress/)
 1. [Cài đặt WordPress và công cụ lập trình](http://laptrinhweb.org/cai-dat-wordpress-va-cong-cu-lap-trinh/)
