@@ -6,4 +6,4 @@ Ngoài các menu mặc định được tạo ra sẵn sau khi cài đặt WordP
 
 Vậy chốt lại các vấn đề thì admin menu page là hệ thống quản lý danh sách các menu trong vùng admin, nó trỏ link đến các page để chỉnh sửa và thêm mới một hành động nào đó.
 
-Còn tiếp...nhấn vào đây để xem tiếp bài[Tạo mới WordPress admin menu page](http://laptrinhweb.org/tao-moi-wordpress-admin-menu-page/)
+Còn tiếp...nhấn vào đây để xem tiếp bài [Tạo mới WordPress admin menu page](http://laptrinhweb.org/tao-moi-wordpress-admin-menu-page/)
