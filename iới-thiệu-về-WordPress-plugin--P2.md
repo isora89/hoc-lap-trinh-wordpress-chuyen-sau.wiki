@@ -1,4 +1,4 @@
-Như vậy ở bài Giới thiệu về WordPress plugin -P1, tôi đã trình bày 3 vấn đề quan trọng về plugin thì ở bài này , chúng ta sẽ tiếp tục tìm hiểu về những vấn đề còn lại của plugin.Trước khi vào bài này thì tôi muốn bạn dành ra ít phút xem lại P1, mục đích để bạn ôn tập lại bài cũ vì kiến thức bài này sẽ liên kết mật thiết với bài trước.
+Như vậy tôi đã trình bày 3 vấn đề quan trọng về plugin thì ở bài này , chúng ta sẽ tiếp tục tìm hiểu về những vấn đề còn lại của plugin.Trước khi vào bài này thì tôi muốn bạn dành ra ít phút xem lại P1, mục đích để bạn ôn tập lại bài cũ vì kiến thức bài này sẽ liên kết mật thiết với bài trước.
 
 # Cài đặt bằng bảng điều khiển
 
