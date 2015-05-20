@@ -1,0 +1,3 @@
+Như vậy ở hai bài trước thì tôi đã hướng dẫn bạn xây dựng Book Metaboxes và cũng chỉ hướng tối ưu & bảo mật Metaboxes khá chi tiết và đầy đủ,  Hôm nay tôi sẽ hướng dẫn bạn cách hiển thị phần Metaboxes đó ra ngoài trang chủ của một giao diện bất kì mà bạn thích. Tuy nhiên chúng ta sẽ không sửa code trong các themes đó mà sẽ kế thừa lại themes gốc và chỉ override lên nó một số thứ mà thôi, giang hồ hay gọi vấn đề này với tên thân mật là Child Themes. Nội dung trong bài Hiển thị WordPress Metaboxes ngoài trang chủ sẽ trình bày hai vấn đề cốt lõi như sau.
+
+Còn tiếp...nhấn vào đây để xem tiếp bài [Hiển thị WordPress Meta boxes ngoài trang chủ](http://laptrinhweb.org/hien-thi-wordpress-meta-boxes-ngoai-trang-chu/)
