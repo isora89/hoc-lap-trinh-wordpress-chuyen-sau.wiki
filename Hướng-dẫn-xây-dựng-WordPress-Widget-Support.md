@@ -1,0 +1,3 @@
+Đáng lẽ hôm nay tôi sẽ chia sẽ với bạn một phần khá là quan trọng trong WordPress đó là Custom Post, nhưng vì thời gian cận lễ nên tôi chưa có chuẩn bị xong dàn bài nên tạm thời sẽ Hướng dẫn xây dựng WordPress Widget Support. Nói support cho nó sang chảnh vậy thôi chứ thành phần tạo nên Widget cũng đơn giản lắm, nhưng trong bài tôi sẽ chia sẽ với bạn một số kỹ thuật quản lý Widget khá hay.
+
+Còn tiếp...nhấn vào đây để xem tiếp bài [Hướng dẫn xây dựng WordPress Widget Support](http://laptrinhweb.org/huong-dan-xay-dung-wordpress-widget-support/)
